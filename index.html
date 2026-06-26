@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Responsive Image Gallery</title>
+<link rel="stylesheet" href="style.css" >
+</head>
+<body>
+<header class="topbar">
+<h1>My Photo Gallery</h1>
+<div class="filters">
+<button data-filter="all" class="active">All</button>
+<button data-filter="nature">Nature</button>
+<button data-filter="city">City</button>
+<button data-filter="people">People</button>
+</div>
+</header> <main>
+<section class="gallery" id="gallery">
+<!-- Thumbnails: include data-index and data-category -->
+<img src="https://picsum.photos/id/1018/600/400" alt="Nature 1" data-index="0" data-category="naturgit">
+<img src="https://picsum.photos/id/1025/600/400" alt="People 1" data-index="1" data-category="people">
+<img src="https://picsum.photos/id/1031/600/400" alt="City 1" data-index="2" data-category="city">
+<img src="https://picsum.photos/id/1016/600/400" alt="Nature 2" data-index="3" data-category="nature">
+<img src="https://picsum.photos/id/1011/600/400" alt="City 2" data-index="4" data-category="city">
+<img src="https://picsum.photos/id/1005/600/400" alt="People 2" data-index="5" data-category="people">
+<img src="https://picsum.photos/id/1015/600/400" alt="Nature 3" data-index="6" data-category="nature">
+<img src="https://picsum.photos/id/1003/600/400" alt="City 3" data-index="7" data-category="city">
+<img src="https://picsum.photos/id/1021/600/400" alt="People 3" data-index="8" data-category="people">
+</section>
+</main> <!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+<button class="lb-close" id="lbClose" aria-label="Close">×</button>
+<button class="lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+<div class="lb-content">
+<img id="lbImage" src="" alt="expanded view">
+<div class="caption" id="lbCaption"></div>
+<div class="lb-controls">
+<button id="lbFilterDefault" class="filter-toggle">No filter</button>
+<select id="imageEffect" title="Image filter">
+<option value="none">None</option>
+<option value="grayscale(100%)">Grayscale</option>
+<option value="sepia(60%)">Sepia</option>
+<option value="contrast(125%)">High contrast</option>
+<option value="saturate(150%)">Saturated</option>
+</select>
+</div>
+</div>
+<button class="lb-next" id="lbNext" aria-label="Next">›</button>
+</div> <script src="script.js"></script>
+</body>
+</html>
